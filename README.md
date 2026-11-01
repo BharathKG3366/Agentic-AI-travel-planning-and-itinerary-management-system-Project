@@ -1,4 +1,4 @@
-# VoyageWise AI — Agentic Travel Planning & Itinerary Management
+# VoyageWise AI — AN AGENTIC AI-BASED MULTI-AGENT SYSTEM FOR INTEGRATED AIR AND RAIL TRAVEL PLANNING AND ADAPTIVE ITINERARY MANAGEMENT
 
 A beginner-friendly M.Tech. CSE mini-project that combines an explicit multi-agent workflow, external tool calling, constraint-based itinerary planning, local memory, human approval, and feedback-driven dynamic replanning. It supports flight search, Indian train route/fare discovery, destination places and weather forecasts.
 
